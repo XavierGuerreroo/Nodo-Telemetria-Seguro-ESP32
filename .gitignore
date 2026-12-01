@@ -1,0 +1,35 @@
+# Credenciales
+credenciales.h
+certificados.h
+secrets.h
+credentials.h
+certificates.h
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+*.cer
+*.der
+.env
+.env.*
+!.env.example
+.aws/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Arduino y compilación
+build/
+.pio/
+*.bin
+*.elf
+
+# Archivos temporales
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
